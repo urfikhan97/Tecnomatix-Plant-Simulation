@@ -1,0 +1,15 @@
+is
+	FIF:object;
+do
+	FIF := FileInterface;
+	if @.getNo = 1 then
+		FIF.writeLn("Machine, Entity, ProcTime");
+		FIF.write(?.Name,", ");
+		FIF.write(?.MU.getNo,", ");
+		FIF.writeLn(?.ProcTime);
+	else;
+		FIF.write(?.Name,", ");
+		FIF.write(?.MU.getNo,", ");
+		FIF.writeLn(?.ProcTime);
+	end;
+end;
